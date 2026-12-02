@@ -72,7 +72,6 @@ export const wedding = {
     { src: '/media/hands.jpg', caption: 'The little details' },
     { src: '/media/walk.jpg', caption: 'Side by side' },
   ],
-  sharing: { image: '/media/share.jpg' },
   music: '/media/mangal-rang.m4a',
   rsvp: {
     title: 'Will you join us?',
@@ -95,13 +94,6 @@ export function formatWeddingDate(value: string, options: Intl.DateTimeFormatOpt
 }
 
 export const fullDate = formatWeddingDate(wedding.date, { day: 'numeric', month: 'long', year: 'numeric' })
-
-export const weddingMetadata = {
-  title: coupleName + ' | Wedding Invitation',
-  description: 'Join ' + wedding.couple.first + ' and ' + wedding.couple.second + ' as they begin their beautiful journey together.',
-  image: wedding.sharing.image,
-  imageAlt: coupleName + ' wedding invitation artwork',
-}
 
 export function formatEventTime(date: string, time: string) {
   return formatWeddingDate(date + 'T' + time + ':00' + offset, { hour: 'numeric', minute: '2-digit', hour12: true })

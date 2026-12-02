@@ -19,17 +19,17 @@ Open the local URL printed by Vite. Use `npm run build` to type-check and create
 - Replace the placeholder images and music in [public/media](public/media), and update the corresponding alternative text and captions. The images depict a fictional couple and were generated for this invitation. The invitation plays the supplied Mangal Rang track from public/media/mangal-rang.m4a.
 - Set the venue map and directions URLs. Each event can have its own destination.
 - RSVP validates and previews the response in memory. It clears on reload. To collect replies, connect [the RSVP service](src/services/rsvp.ts) to a backend and update the form copy and confirmation to reflect the real submission result.
-- The page title and sharing description use the couple’s names from the same configuration file.
+- The page title and social sharing details are set directly in [index.html](index.html) so crawlers can read them from the initial HTML.
 
 ## Deploy and share
 
-1. Set `VITE_SITE_URL` to the final public HTTPS URL in the host’s build environment or in a local `.env.production` file. The build emits an absolute Open Graph image URL and canonical URL.
+1. If the production domain changes, update the absolute canonical, page, and preview image URLs in `index.html`.
 2. Run `npm ci` and `npm run build`, then publish `dist/` to any static host. For a Git-connected static host, set the build command to `npm run build` and the output directory to `dist`.
-3. Check the public link and its WhatsApp preview before forwarding it to guests. The preview uses `public/media/share.jpg`.
+3. Check the public link and its WhatsApp preview before forwarding it to guests. The preview uses [wedding-preview.jpg](public/wedding-preview.jpg), a 1200 × 630 image composed using the site’s existing floral and placeholder portrait assets.
 
 ## Placeholder artwork
 
-The built-in image generator created the artwork in `public/media/florals.jpg`, `portrait.jpg`, `walk.jpg`, and `hands.jpg`. The share card and favicon use the same floral artwork.
+The built-in image generator created the artwork in `public/media/florals.jpg`, `portrait.jpg`, `walk.jpg`, and `hands.jpg`. The favicon uses the same floral artwork.
 
 > Generate a landscape 3:2 luxury Indian wedding visual contact sheet in a precise 2x2 grid with no gutters, no typography. Top left: antique deep oxblood red invitation paper with elaborate softly lit vintage Indian miniature-style dusty rose, terracotta and gold peony flower branches entering from all four corners; leave entire middle empty flat dark burgundy, very dark and readable under white text, elegant grain. Other three equal quadrants are distinct photoreal wedding photos of the same fictional Indian couple, groom in ivory sherwani with dark hair and bride in deep maroon lehenga with gold jewelry: top right waist-up romantic portrait in sandstone palace arch, bottom left full-length walking together through a warm sandstone colonnade, bottom right intimate close-up of intertwined henna hands and jewelry. Warm luxury editorial film photography. Each quadrant is separately cropped for a website. No borders, no watermarks.
 
