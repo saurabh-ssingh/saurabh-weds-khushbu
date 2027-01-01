@@ -53,14 +53,14 @@ export const wedding = {
   },
   welcome: {
     tagline: 'Two hearts, one beautiful journey.',
-    photo: '/media/portrait.jpg',
-    alt: 'An Indian couple beneath a sandstone palace arch',
+    photo: '/media/couple-floral-portrait.jpg',
+    alt: 'Saurabh and Khushbu together in front of a wall of flowers',
   },
   story: {
     title: 'Two Souls, One Journey',
     intro: 'Some stories begin with a grand gesture. Ours began with a conversation we never wanted to end.',
-    photo: '/media/walk.jpg',
-    alt: 'An Indian couple walking together through a sandstone colonnade',
+    photo: '/media/couple-garden-dance.jpg',
+    alt: 'Saurabh and Khushbu dancing together in the garden',
     milestones: [
       { title: 'The first hello', text: 'A chance introduction became hours of conversation and the beginning of something wonderful.' },
       { title: 'The sweetest yes', text: 'Surrounded by the people we love, we said yes to a lifetime of small adventures together.' },
@@ -68,9 +68,9 @@ export const wedding = {
     ],
   },
   gallery: [
-    { src: '/media/portrait.jpg', caption: 'Beneath the palace arch' },
-    { src: '/media/hands.jpg', caption: 'The little details' },
-    { src: '/media/walk.jpg', caption: 'Side by side' },
+    { src: '/media/couple-floral-portrait.jpg', caption: 'Among the flowers' },
+    { src: '/media/couple-garden-dance.jpg', caption: 'A dance in the garden' },
+    { src: '/media/couple-garden-twirl.jpg', caption: 'One more twirl' },
   ],
   music: '/media/mangal-rang.m4a',
   rsvp: {
