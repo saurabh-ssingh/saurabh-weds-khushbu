@@ -73,16 +73,11 @@ export const wedding = {
     { src: '/media/couple-garden-twirl.jpg', caption: 'One more twirl' },
   ],
   music: '/media/mangal-rang.m4a',
-  rsvp: {
-    title: 'Will you join us?',
-    intro: 'The dance floor is calling. Will you pick up?',
-    options: [
-      { value: 'count-me-in', label: 'Count me in!', detail: 'My wedding outfit is ready.' },
-      { value: 'dance-floor', label: 'Yes, save me a dance!', detail: 'I’ve been practising my moves.' },
-      { value: 'first-in-line', label: 'Yes, with bells on!', detail: 'I’ll be first in line for the mithai.' },
-    ] as const,
-  },
-  farewell: { text: 'Your presence will make our celebration even more special.', signoff: 'With love and gratitude' },
+  contacts: [
+    { number: '+919792733298', display: '+91 97927 33298' },
+    { number: '+917408440104', display: '+91 74084 40104' },
+  ],
+  farewell: { text: 'Your presence will make our celebration even more special.', family: '& family', signoff: 'With love and gratitude' },
 }
 
 export const coupleName = wedding.couple.first + ' & ' + wedding.couple.second

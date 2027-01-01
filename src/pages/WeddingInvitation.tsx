@@ -8,7 +8,7 @@ import { SectionTitle } from '../components/Editorial'
 import Countdown from '../components/Countdown'
 import PhotoGallery from '../components/PhotoGallery'
 import VenueSection from '../components/VenueSection'
-import RSVPForm from '../components/RSVPForm'
+import WeddingContacts from '../components/WeddingContacts'
 import Footer from '../components/Footer'
 import MusicPlayer, { type MusicPlayerHandle } from '../components/MusicPlayer'
 
@@ -24,7 +24,7 @@ function InvitationContent() {
     <section className="section countdown-section"><SectionTitle label="Counting down">Until We Say I Do</SectionTitle><Countdown /></section>
     <PhotoGallery />
     <VenueSection />
-    <RSVPForm />
+    <WeddingContacts />
     <Footer />
   </main>
 }

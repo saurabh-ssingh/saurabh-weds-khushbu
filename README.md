@@ -18,7 +18,7 @@ Open the local URL printed by Vite. Use `npm run build` to type-check and create
 - Edit [weddingConfig.ts](src/data/weddingConfig.ts) for the couple’s names, copy, story, events, venue, gallery, and audio path. The confirmed February 2027 dates are configured. The event times are pending. Set the wedding time in 24-hour format when confirmed. Until then, both countdowns target the start of the wedding day in India.
 - The invitation uses the couple’s supplied photos from [public/media](public/media). Update the corresponding alternative text and captions when replacing photos. The invitation plays the supplied Mangal Rang track from public/media/mangal-rang.m4a.
 - Set the venue map and directions URLs. Each event can have its own destination.
-- RSVP validates and previews the response in memory. It clears on reload. To collect replies, connect [the RSVP service](src/services/rsvp.ts) to a backend and update the form copy and confirmation to reflect the real submission result.
+- Update the tap-to-call numbers in `weddingConfig.ts`.
 - The page title and social sharing details are set directly in [index.html](index.html) so crawlers can read them from the initial HTML.
 
 ## Deploy and share
