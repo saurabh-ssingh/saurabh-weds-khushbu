@@ -1,14 +1,14 @@
 import { MessageCircle, Phone } from 'lucide-react'
-import { wedding } from '../data/weddingConfig'
+import type { getInvitationDetails } from '../data/weddingConfig'
 import { SectionTitle } from './Editorial'
 
-export default function WeddingContacts() {
+export default function WeddingContacts({ contacts }: Pick<ReturnType<typeof getInvitationDetails>, 'contacts'>) {
   return <section id="contact" className="section wedding-contacts">
     <div className="contact-card">
       <SectionTitle label="Get in touch">For wedding enquiries</SectionTitle>
       <p className="lede">Need directions or help with the celebrations? Call or message us.</p>
       <div className="contact-links">
-        {wedding.contacts.map(({ number, display }) => (
+        {contacts.map(({ number, display }) => (
           <div className="contact-actions" key={number}>
             <a className="button button-dark" href={'tel:' + number} aria-label={'Call ' + display}>
               <Phone size={16} aria-hidden="true" />

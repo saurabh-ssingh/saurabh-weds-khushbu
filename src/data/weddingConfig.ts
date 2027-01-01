@@ -31,6 +31,11 @@ const dharaniVenue: EventVenue = {
   directions: 'https://maps.app.goo.gl/LoMCqhmouafNTZ6D7',
 }
 
+const uttampurVenue: EventVenue = {
+  name: 'Uttampur, Bihar',
+  directions: 'https://www.google.com/maps/search/?api=1&query=25.4154656%2C83.9082483',
+}
+
 const events: WeddingEvent[] = [
   { name: 'Tilak', icon: 'sparkles', date: '2027-02-11', venue: tilakVenue, description: 'Our families come together to bless the groom and begin the wedding festivities.' },
   { name: 'Haldi', icon: 'sun', date: '2027-02-13', venue: dharaniVenue, description: 'A celebration of turmeric, marigolds, and laughter.' },
@@ -81,6 +86,20 @@ export const wedding = {
 }
 
 export const coupleName = wedding.couple.first + ' & ' + wedding.couple.second
+
+export function getInvitationDetails(search: string) {
+  if (new URLSearchParams(search).get('side') !== 'bride') {
+    return { events: wedding.events, contacts: wedding.contacts }
+  }
+
+  return {
+    events: wedding.events.map(event => event.venue === dharaniVenue ? { ...event, venue: uttampurVenue } : event),
+    contacts: [
+      { number: '+919891215507', display: '+91 98912 15507' },
+      { number: '+918588954111', display: '+91 85889 54111' },
+    ],
+  }
+}
 
 export function formatWeddingDate(value: string, options: Intl.DateTimeFormatOptions) {
   const instant = value.length === 10 ? new Date(value + 'T12:00:00Z') : new Date(value)

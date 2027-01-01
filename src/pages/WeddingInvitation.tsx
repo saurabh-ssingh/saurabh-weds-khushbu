@@ -12,7 +12,10 @@ import WeddingContacts from '../components/WeddingContacts'
 import Footer from '../components/Footer'
 import MusicPlayer, { type MusicPlayerHandle } from '../components/MusicPlayer'
 
+import { getInvitationDetails } from '../data/weddingConfig'
+
 function InvitationContent() {
+  const { events, contacts } = getInvitationDetails(window.location.search)
   useEffect(() => {
     document.getElementById('invitation-title')?.focus({ preventScroll: true })
   }, [])
@@ -20,11 +23,11 @@ function InvitationContent() {
   return <main className="invitation-content">
     <HeroSection />
     <OurStory />
-    <WeddingEvents />
+    <WeddingEvents events={events} />
     <section className="section countdown-section"><SectionTitle label="Counting down">Until We Say I Do</SectionTitle><Countdown /></section>
     <PhotoGallery />
     <VenueSection />
-    <WeddingContacts />
+    <WeddingContacts contacts={contacts} />
     <Footer />
   </main>
 }
